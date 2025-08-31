@@ -425,11 +425,11 @@
       "source": "User report"
     },
     {
-      "channelId": "@WonderDocs",
-      "channelName": "Wonder",
+      "channelId": "@kurzgesagt",
+      "channelName": "Kurzgesagt – In a Nutshell",
       "level": "confirmed",
-      "description": "Channel has been compromised by corporate interests. Content now focuses heavily on sponsored products and misleading hype rather than educational material.",
-      "dateAdded": "2025-07-24",
+      "description": "Channel has been criticized for accepting a significant grant from the Bill and Melinda Gates Foundation and other billionaires, leading to allegations of promoting their financial and political interests. Specific concerns include a perceived lack of transparency regarding sponsorships, oversimplification of complex topics like climate change and pharmaceuticals, and presenting data that allegedly aligns with sponsors' views rather than offering a neutral, scientific perspective.",
+      "dateAdded": "2025-08-31",
       "source": "User report"
     }
   ]
